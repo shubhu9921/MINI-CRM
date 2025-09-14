@@ -1,0 +1,20 @@
+# Node dependencies
+crm-frontend/node_modules/
+crm-backend/node_modules/
+
+# Next.js build
+crm-frontend/.next/
+
+# Environment variables
+crm-frontend/.env
+crm-frontend/.env.local
+crm-backend/.env
+crm-backend/.env.local
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# Optional editor/system files
+.vscode/
+.DS_Store

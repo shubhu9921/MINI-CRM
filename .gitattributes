@@ -1,0 +1,12 @@
+# Auto normalize line endings
+* text=auto
+
+# Specific file types
+*.js text
+*.ts text
+*.jsx text
+*.tsx text
+*.json text
+*.css text
+*.html text
+
