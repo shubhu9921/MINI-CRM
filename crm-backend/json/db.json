@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": "u123",
+      "name": "Alice",
+      "email": "alice@acme.com",
+      "password": "$2a$10$examplehashedpassword",
+      "role": "rep"
+    },
+    {
+      "id": "u124",
+      "name": "Manager Mike",
+      "email": "mike@acme.com",
+      "password": "$2a$10$anotherhashedpassword",
+      "role": "manager"
+    },
+    {
+      "id": "8118f4ba-6538-43b4-8ba4-2b56e763fc3f",
+      "name": "Alice",
+      "email": "alice@acme.com",
+      "password": "password123",
+      "role": "rep"
+    },
+    {
+      "id": "2793870c-b247-4eac-8e1b-846e3d88575b",
+      "name": "Alice",
+      "email": "alice@acme.com",
+      "password": "password123",
+      "role": "rep"
+    }
+  ],
+  "leads": [
+    {
+      "id": "l001",
+      "name": "Bob Buyer",
+      "email": "bob@buyer.com",
+      "phone": "9999999999",
+      "status": "New",
+      "ownerId": "u123"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "o001",
+      "title": "Bob Buyer – First Deal",
+      "value": 5000,
+      "stage": "Discovery",
+      "ownerId": "u123",
+      "leadId": "l001"
+    }
+  ]
+}
